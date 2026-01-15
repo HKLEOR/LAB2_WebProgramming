@@ -1,0 +1,13 @@
+.app-bg {
+  min-height: 100vh;
+  width: 100%;
+  background-size: 100%;
+  background-position: center top;
+  background-repeat: no-repeat;
+}
+
+@media (max-width: 768px) {
+  .app-bg {
+    background-size: 100%;
+  }
+}
